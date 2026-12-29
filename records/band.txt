@@ -1,0 +1,25 @@
+Lagrange norm upper 467629/277200 hinge coefficients sum up to 0.2762566638825209
+positive half t nodes 336 coefficient degree 216
+z block 0 max node radius 2.7106758504522767e-10
+z block 20 max node radius 2.7217056386424657e-10
+z block 40 max node radius 2.731408987894101e-10
+z block 60 max node radius 2.7468027852293355e-10
+z block 80 max node radius 2.758964168253785e-10
+z block 100 max node radius 2.771550211556566e-10
+node radius 2.787274577876792e-10
+intervals 0 gap 0.07456826095833831
+intervals 20 gap 0.13095607579002325
+intervals 40 gap 0.16266903506824623
+intervals 60 gap 0.17253702850946992
+intervals 80 gap 0.1384388673357834
+intervals 100 gap 0.10128434364358295
+r bin 0 /8, raw floor in millionths 74568
+r bin 1 /8, raw floor in millionths 76542
+r bin 2 /8, raw floor in millionths 83952
+r bin 3 /8, raw floor in millionths 96717
+r bin 4 /8, raw floor in millionths 114537
+r bin 5 /8, raw floor in millionths 136026
+r bin 6 /8, raw floor in millionths 133243
+r bin 7 /8, raw floor in millionths 93629
+min before tail 0.07456826095833831 after all debits, lower millionths 70568
+PASS variance band 10768191 nodes 8847360 cells, F > .07056

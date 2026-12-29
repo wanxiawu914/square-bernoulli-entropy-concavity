@@ -1,0 +1,9 @@
+PASS n 201 grid 512 sites 611484 cell intersections 2165904
+PASS n 202 grid 512 sites 614526 cell intersections 2165904
+PASS n 267 grid 512 sites 812256 cell intersections 2366676
+PASS n 268 grid 512 sites 815298 cell intersections 2360592
+PASS n 401 grid 384 sites 1219884 cell intersections 2384928
+PASS n 402 grid 384 sites 1222926 cell intersections 2372760
+PASS n 403 grid 384 sites 1225968 cell intersections 2391012
+PASS n 1009 grid 384 sites 3069420 cell intersections 4234464
+PASS conditional sites / intersections 9591762 20442240

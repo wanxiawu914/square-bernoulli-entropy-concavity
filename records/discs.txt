@@ -1,0 +1,5 @@
+PASS Re L < 0 on r disc, boxes 4 upper millionths -598981
+PASS Re L < 0 on z disc, boxes 4 upper millionths -609546
+PASS Re L < 0 on x disc, boxes 4 upper millionths -426592
+Old radii, Cauchy upper estimate without erroneous factorial, in millionths: 916299 916300
+PASS interpolation / total upper in 1e-12: 53982 260291

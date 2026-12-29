@@ -1,0 +1,220 @@
+PASS analytic constants. Python 3.12.10 NumPy 2.5.5
+grid 4 of 1080
+grid 68 of 1080
+grid 132 of 1080
+grid 196 of 1080
+grid 260 of 1080
+grid 324 of 1080
+grid 388 of 1080
+grid 452 of 1080
+grid 516 of 1080
+grid 580 of 1080
+grid 644 of 1080
+grid 708 of 1080
+grid 772 of 1080
+grid 836 of 1080
+grid 900 of 1080
+grid 964 of 1080
+grid 1028 of 1080
+n=  1 cells=896 min_margin=0.05858468 at [1024,1032]/16384
+n=  2 cells=960 min_margin=0.06051002 at [512,520]/16384
+n=  3 cells=982 min_margin=0.06017747 at [336,344]/16384
+n=  4 cells=992 min_margin=0.06196684 at [256,264]/16384
+n=  5 cells=999 min_margin=0.06125443 at [200,208]/16384
+n=  6 cells=1003 min_margin=0.06234442 at [168,176]/16384
+n=  7 cells=1006 min_margin=0.06282116 at [144,152]/16384
+n=  8 cells=1008 min_margin=0.06426043 at [128,136]/16384
+n=  9 cells=1010 min_margin=0.06350332 at [112,120]/16384
+n= 10 cells=1012 min_margin=0.06049055 at [96,104]/16384
+n= 11 cells=1013 min_margin=0.06114989 at [88,96]/16384
+n= 12 cells=1014 min_margin=0.06065976 at [80,88]/16384
+n= 13 cells=1015 min_margin=0.05899314 at [72,80]/16384
+n= 14 cells=1015 min_margin=0.06397583 at [72,80]/16384
+n= 15 cells=1016 min_margin=0.06049626 at [64,72]/16384
+n= 16 cells=1016 min_margin=0.06492118 at [64,72]/16384
+n= 17 cells=1020 min_margin=0.06773896 at [60,61]/16384
+n= 18 cells=1024 min_margin=0.06710429 at [56,57]/16384
+n= 19 cells=1027 min_margin=0.06724289 at [53,54]/16384
+n= 20 cells=1029 min_margin=0.06838929 at [51,52]/16384
+n= 21 cells=1032 min_margin=0.06770312 at [48,49]/16384
+n= 22 cells=1034 min_margin=0.06817595 at [46,47]/16384
+n= 23 cells=1036 min_margin=0.06834707 at [44,45]/16384
+n= 24 cells=1038 min_margin=0.06821284 at [42,43]/16384
+n= 25 cells=1040 min_margin=0.06777084 at [40,41]/16384
+n= 26 cells=1041 min_margin=0.06896279 at [39,40]/16384
+n= 27 cells=1043 min_margin=0.06797853 at [37,38]/16384
+n= 28 cells=1044 min_margin=0.06878838 at [36,37]/16384
+n= 29 cells=1045 min_margin=0.06944715 at [35,36]/16384
+n= 30 cells=1046 min_margin=0.06995272 at [34,35]/16384
+n= 31 cells=1047 min_margin=0.07030339 at [33,34]/16384
+n= 32 cells=1048 min_margin=0.07049779 at [32,33]/16384
+n= 33 cells=1049 min_margin=0.07053438 at [31,32]/16384
+n= 34 cells=1050 min_margin=0.07041226 at [30,31]/16384
+n= 35 cells=1051 min_margin=0.07013064 at [29,30]/16384
+n= 36 cells=1052 min_margin=0.06968887 at [28,29]/16384
+n= 37 cells=1053 min_margin=0.06908667 at [27,28]/16384
+n= 38 cells=1054 min_margin=0.06832409 at [26,27]/16384
+n= 39 cells=1054 min_margin=0.07043059 at [26,27]/16384
+n= 40 cells=1055 min_margin=0.06942405 at [25,26]/16384
+n= 41 cells=1056 min_margin=0.06825677 at [24,25]/16384
+n= 42 cells=1056 min_margin=0.07021001 at [24,25]/16384
+n= 43 cells=1057 min_margin=0.06879609 at [23,24]/16384
+n= 44 cells=1057 min_margin=0.07067660 at [23,24]/16384
+n= 45 cells=1058 min_margin=0.06901469 at [22,23]/16384
+n= 46 cells=1058 min_margin=0.07081948 at [22,23]/16384
+n= 47 cells=1059 min_margin=0.06890901 at [21,22]/16384
+n= 48 cells=1059 min_margin=0.07063543 at [21,22]/16384
+n= 49 cells=1060 min_margin=0.06847659 at [20,21]/16384
+n= 50 cells=1060 min_margin=0.07012221 at [20,21]/16384
+n= 51 cells=1060 min_margin=0.07177866 at [20,21]/16384
+n= 52 cells=1061 min_margin=0.06927868 at [19,20]/16384
+n= 53 cells=1061 min_margin=0.07085114 at [19,20]/16384
+n= 54 cells=1062 min_margin=0.06810490 at [18,19]/16384
+n= 55 cells=1062 min_margin=0.06959144 at [18,19]/16384
+n= 56 cells=1062 min_margin=0.07108695 at [18,19]/16384
+n= 57 cells=1063 min_margin=0.06800103 at [17,18]/16384
+n= 58 cells=1063 min_margin=0.06940806 at [17,18]/16384
+n= 59 cells=1063 min_margin=0.07082315 at [17,18]/16384
+n= 60 cells=1063 min_margin=0.07224628 at [17,18]/16384
+n= 61 cells=1064 min_margin=0.06872419 at [16,17]/16384
+n= 62 cells=1064 min_margin=0.07005580 at [16,17]/16384
+n= 63 cells=1064 min_margin=0.07139459 at [16,17]/16384
+n= 64 cells=1064 min_margin=0.07274058 at [16,17]/16384
+n= 65 cells=1065 min_margin=0.06878354 at [15,16]/16384
+n= 66 cells=1065 min_margin=0.07003536 at [15,16]/16384
+n= 67 cells=1065 min_margin=0.07129354 at [15,16]/16384
+n= 68 cells=1065 min_margin=0.07255811 at [15,16]/16384
+n= 69 cells=1066 min_margin=0.06817028 at [14,15]/16384
+n= 70 cells=1066 min_margin=0.06933850 at [14,15]/16384
+n= 71 cells=1066 min_margin=0.07051230 at [14,15]/16384
+n= 72 cells=1066 min_margin=0.07169168 at [14,15]/16384
+n= 73 cells=1066 min_margin=0.07287665 at [14,15]/16384
+n= 74 cells=1067 min_margin=0.06796165 at [13,14]/16384
+n= 75 cells=1067 min_margin=0.06904780 at [13,14]/16384
+n= 76 cells=1067 min_margin=0.07013881 at [13,14]/16384
+n= 77 cells=1067 min_margin=0.07123466 at [13,14]/16384
+n= 78 cells=1067 min_margin=0.07233536 at [13,14]/16384
+n= 79 cells=1068 min_margin=0.06690182 at [12,13]/16384
+n= 80 cells=1068 min_margin=0.06790181 at [12,13]/16384
+n= 81 cells=1068 min_margin=0.06890593 at [12,13]/16384
+n= 82 cells=1068 min_margin=0.06991421 at [12,13]/16384
+n= 83 cells=1068 min_margin=0.07092663 at [12,13]/16384
+n= 84 cells=1068 min_margin=0.07194320 at [12,13]/16384
+n= 85 cells=1068 min_margin=0.07296392 at [12,13]/16384
+n= 86 cells=1069 min_margin=0.06681217 at [11,12]/16384
+n= 87 cells=1069 min_margin=0.06772952 at [11,12]/16384
+n= 88 cells=1069 min_margin=0.06865036 at [11,12]/16384
+n= 89 cells=1069 min_margin=0.06957470 at [11,12]/16384
+n= 90 cells=1069 min_margin=0.07050252 at [11,12]/16384
+n= 91 cells=1069 min_margin=0.07143385 at [11,12]/16384
+n= 92 cells=1069 min_margin=0.07236867 at [11,12]/16384
+n= 93 cells=1069 min_margin=0.07330699 at [11,12]/16384
+n= 94 cells=1070 min_margin=0.06634367 at [10,11]/16384
+n= 95 cells=1070 min_margin=0.06717612 at [10,11]/16384
+n= 96 cells=1070 min_margin=0.06801145 at [10,11]/16384
+n= 97 cells=1070 min_margin=0.06884965 at [10,11]/16384
+n= 98 cells=1070 min_margin=0.06969074 at [10,11]/16384
+n= 99 cells=1070 min_margin=0.07053471 at [10,11]/16384
+n=100 cells=1070 min_margin=0.07138156 at [10,11]/16384
+n=101 cells=1070 min_margin=0.07223131 at [10,11]/16384
+n=102 cells=1070 min_margin=0.07308393 at [10,11]/16384
+n=103 cells=1071 min_margin=0.06522122 at [9,10]/16384
+n=104 cells=1071 min_margin=0.06596579 at [9,10]/16384
+n=105 cells=1071 min_margin=0.06671266 at [9,10]/16384
+n=106 cells=1071 min_margin=0.06746185 at [9,10]/16384
+n=107 cells=1071 min_margin=0.06821335 at [9,10]/16384
+n=108 cells=1071 min_margin=0.06896717 at [9,10]/16384
+n=109 cells=1071 min_margin=0.06972330 at [9,10]/16384
+n=110 cells=1071 min_margin=0.07048175 at [9,10]/16384
+n=111 cells=1071 min_margin=0.07124252 at [9,10]/16384
+n=112 cells=1071 min_margin=0.07200561 at [9,10]/16384
+n=113 cells=1071 min_margin=0.07277102 at [9,10]/16384
+n=114 cells=1072 min_margin=0.06381776 at [8,9]/16384
+n=115 cells=1072 min_margin=0.06447284 at [8,9]/16384
+n=116 cells=1072 min_margin=0.06512972 at [8,9]/16384
+n=117 cells=1072 min_margin=0.06578839 at [8,9]/16384
+n=118 cells=1072 min_margin=0.06644884 at [8,9]/16384
+n=119 cells=1072 min_margin=0.06711110 at [8,9]/16384
+n=120 cells=1072 min_margin=0.06777514 at [8,9]/16384
+n=121 cells=1072 min_margin=0.06844098 at [8,9]/16384
+n=122 cells=1072 min_margin=0.06910862 at [8,9]/16384
+n=123 cells=1072 min_margin=0.06977805 at [8,9]/16384
+n=124 cells=1072 min_margin=0.07044928 at [8,9]/16384
+n=125 cells=1072 min_margin=0.07112231 at [8,9]/16384
+n=126 cells=1072 min_margin=0.07179714 at [8,9]/16384
+n=127 cells=1072 min_margin=0.07247376 at [8,9]/16384
+n=128 cells=1072 min_margin=0.07315219 at [8,9]/16384
+n=129 cells=1073 min_margin=0.06269730 at [7,8]/16384
+n=130 cells=1073 min_margin=0.06326239 at [7,8]/16384
+n=131 cells=1073 min_margin=0.06382880 at [7,8]/16384
+n=132 cells=1073 min_margin=0.06439652 at [7,8]/16384
+n=133 cells=1073 min_margin=0.06496557 at [7,8]/16384
+n=134 cells=1073 min_margin=0.06553593 at [7,8]/16384
+n=135 cells=1073 min_margin=0.06610761 at [7,8]/16384
+n=136 cells=1073 min_margin=0.06668061 at [7,8]/16384
+n=137 cells=1073 min_margin=0.06725493 at [7,8]/16384
+n=138 cells=1073 min_margin=0.06783057 at [7,8]/16384
+n=139 cells=1073 min_margin=0.06840753 at [7,8]/16384
+n=140 cells=1073 min_margin=0.06898581 at [7,8]/16384
+n=141 cells=1073 min_margin=0.06956542 at [7,8]/16384
+n=142 cells=1073 min_margin=0.07014635 at [7,8]/16384
+n=143 cells=1073 min_margin=0.07072860 at [7,8]/16384
+n=144 cells=1073 min_margin=0.07131218 at [7,8]/16384
+n=145 cells=1073 min_margin=0.07189708 at [7,8]/16384
+n=146 cells=1073 min_margin=0.07248330 at [7,8]/16384
+n=147 cells=1074 min_margin=0.06023552 at [6,7]/16384
+n=148 cells=1074 min_margin=0.06070562 at [6,7]/16384
+n=149 cells=1074 min_margin=0.06117661 at [6,7]/16384
+n=150 cells=1074 min_margin=0.06164849 at [6,7]/16384
+n=151 cells=1074 min_margin=0.06212125 at [6,7]/16384
+n=152 cells=1074 min_margin=0.06259491 at [6,7]/16384
+n=153 cells=1074 min_margin=0.06306946 at [6,7]/16384
+n=154 cells=1074 min_margin=0.06354490 at [6,7]/16384
+n=155 cells=1074 min_margin=0.06402122 at [6,7]/16384
+n=156 cells=1074 min_margin=0.06449844 at [6,7]/16384
+n=157 cells=1074 min_margin=0.06497655 at [6,7]/16384
+n=158 cells=1074 min_margin=0.06545556 at [6,7]/16384
+n=159 cells=1074 min_margin=0.06593545 at [6,7]/16384
+n=160 cells=1074 min_margin=0.06641624 at [6,7]/16384
+n=161 cells=1074 min_margin=0.06689792 at [6,7]/16384
+n=162 cells=1074 min_margin=0.06738049 at [6,7]/16384
+n=163 cells=1074 min_margin=0.06786396 at [6,7]/16384
+n=164 cells=1074 min_margin=0.06834832 at [6,7]/16384
+n=165 cells=1074 min_margin=0.06883358 at [6,7]/16384
+n=166 cells=1074 min_margin=0.06931972 at [6,7]/16384
+n=167 cells=1074 min_margin=0.06980677 at [6,7]/16384
+n=168 cells=1074 min_margin=0.07029471 at [6,7]/16384
+n=169 cells=1074 min_margin=0.07078354 at [6,7]/16384
+n=170 cells=1074 min_margin=0.07127327 at [6,7]/16384
+n=171 cells=1075 min_margin=0.05659560 at [5,6]/16384
+n=172 cells=1075 min_margin=0.05696574 at [5,6]/16384
+n=173 cells=1075 min_margin=0.05733639 at [5,6]/16384
+n=174 cells=1075 min_margin=0.05770755 at [5,6]/16384
+n=175 cells=1075 min_margin=0.05807921 at [5,6]/16384
+n=176 cells=1075 min_margin=0.05845138 at [5,6]/16384
+n=177 cells=1075 min_margin=0.05882405 at [5,6]/16384
+n=178 cells=1075 min_margin=0.05919724 at [5,6]/16384
+n=179 cells=1075 min_margin=0.05957093 at [5,6]/16384
+n=180 cells=1075 min_margin=0.05994513 at [5,6]/16384
+n=181 cells=1075 min_margin=0.06031983 at [5,6]/16384
+n=182 cells=1075 min_margin=0.06069505 at [5,6]/16384
+n=183 cells=1075 min_margin=0.06107077 at [5,6]/16384
+n=184 cells=1075 min_margin=0.06144700 at [5,6]/16384
+n=185 cells=1075 min_margin=0.06182374 at [5,6]/16384
+n=186 cells=1075 min_margin=0.06220099 at [5,6]/16384
+n=187 cells=1075 min_margin=0.06257875 at [5,6]/16384
+n=188 cells=1075 min_margin=0.06295702 at [5,6]/16384
+n=189 cells=1075 min_margin=0.06333580 at [5,6]/16384
+n=190 cells=1075 min_margin=0.06371509 at [5,6]/16384
+n=191 cells=1075 min_margin=0.06409489 at [5,6]/16384
+n=192 cells=1075 min_margin=0.06447520 at [5,6]/16384
+n=193 cells=1075 min_margin=0.06485601 at [5,6]/16384
+n=194 cells=1075 min_margin=0.06523734 at [5,6]/16384
+n=195 cells=1075 min_margin=0.06561918 at [5,6]/16384
+n=196 cells=1075 min_margin=0.06600153 at [5,6]/16384
+n=197 cells=1075 min_margin=0.06638439 at [5,6]/16384
+n=198 cells=1075 min_margin=0.06676776 at [5,6]/16384
+n=199 cells=1075 min_margin=0.06715165 at [5,6]/16384
+n=200 cells=1075 min_margin=0.06753604 at [5,6]/16384
+PASS 200 lengths, 212209 cells, 1080 nodes per length.
+Smallest margin before node rounding allowance: (Fraction(1094050045408509163442587, 19331008999066743630462976), 171, 5, 6)

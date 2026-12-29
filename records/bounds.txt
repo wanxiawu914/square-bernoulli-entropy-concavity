@@ -1,0 +1,7 @@
+PASS exact scalar constants, moments, both-frequency normalization
+PASS high frequency and midpoint bounds
+PASS complex parameter discs, integral > .0204, Re K0 <= -.059 t^2
+PASS Fourier Taylor series, Gauss rule, Cauchy and interpolation. Density error cap in 1e-12: 260291
+PASS window tail, small mass tail and atom < .004
+PASS upper bounds Re L on r,z,x discs: [-0.8937840703388313, -0.896044174898838, -0.7668091856099981]
+PASS analytic budgets

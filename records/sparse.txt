@@ -1,0 +1,1 @@
+PASS sparse: 2496 intervals. Minimum lower bound in billionths: 44938205 at left numerator 64

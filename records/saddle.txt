@@ -1,0 +1,12 @@
+PASS analytic constants, frequency and mass tails.
+PASS scalar Taylor bounds: 16384 rectangles
+PASS moment bounds E[X^6], E[X^10], E[X^14] <= [16, 1074, 192360]
+Rows give lower/upper bounds in units 1/1000000, rounded outward.
+r-left r-right    base-lo smooth-hi inv-hi log-hi F-lo
+0 1/4    236606 3638 1117354 92706 89280
+1/4 1/2    243520 12134 1199261 99502 74557
+1/2 3/4    273176 33528 1311510 108815 60762
+3/4 7/8    334823 52182 1374371 114030 88633
+7/8 15/16    373346 64529 1407697 116795 105773
+15/16 1    389799 80811 1442371 119672 95116
+PASS: -p^2(1-p)^2 H_n^(2) > 0.060 when np(1-p) >= 128.

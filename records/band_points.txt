@@ -1,0 +1,6 @@
+Lagrange norm upper 467629/277200 hinge coefficients sum up to 0.2762566638825209
+PASS 201 32/201 sites 18470 required widening <= 5.257537552615564e-12
+PASS 201 1/2 sites 32906 required widening <= 1.9864085005342017e-12
+PASS 256 1/8 sites 23833 required widening <= 9.069884733438929e-12
+PASS 512 1/2 sites 133775 required widening <= 2.1804348057463875e-12
+PASS Fourier windows, positive-index sites 208984
